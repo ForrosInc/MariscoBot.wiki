@@ -15,3 +15,7 @@
 + \#Emopoints: Check how many Emojilete points you have (if any)
 + Danbooru:$x: Search for $x tag on Danbooru **Warning: NSFW**
 + \#8ball $x: Marisa answers your questions
++ /votenew:$x: Start a vote on $x
++ /voteyes:$x: Vote yes for $x
++ /voteno:$x: Vote no for $x
++ /votefinish:$x: End vote on $x
